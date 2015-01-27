@@ -16,8 +16,8 @@
  $git clone https://github.com/masa8/totsuka_meguri.git
 ##6. ソースをコピーする
 ##7. ビルド、実行する
- $cordova build iOS
- $cordova run ios
+ $cordova build ios  
+ $cordova run ios  
 
 ##史跡を追加する  
 場所を決める    
