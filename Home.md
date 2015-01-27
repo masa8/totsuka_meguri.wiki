@@ -21,11 +21,11 @@ git clone https://github.com/masa8/totsuka_meguri.git
 cordova build iOS
 cordova run ios
 
-##史跡を追加する
-タイトル
-名前
-位置
-画像
-説明
-行き方
+##史跡を追加する  
+タイトル  
+名前  
+位置  
+画像  
+説明  
+行き方  
 
