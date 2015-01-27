@@ -22,7 +22,12 @@
 
 ##5. ソースをダウンロードする
  $git clone https://github.com/masa8/totsuka_meguri.git
-##6. ソースをコピーする
+##6. ソースをコピーする  
+ config.xml.defaultをコピーして、config.xmlに名前を変えて、コピーする  
+ www/spot.json.defaultをコピーして、spot.jsonに名前を変えて、コピーする  
+ www/libフォルダをコピーする  
+ www/jsフォルダをコピーする  
+ www/resフォルダをコピーする  
 ##7. ビルド、実行する
  $cordova build ios  
  $cordova run ios  
