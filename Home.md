@@ -1,10 +1,10 @@
 #戸塚めぐりアプリの作り方
 
 ##1.プロジェクトを作る  
- $cordova create <App Name>  com.example.app “app”
+ $cordova create "App Name"  com.example.app “app”
 
 ##2.対応OSを決める
- $cd <App Name>  
+ $cd "App Name" 
  $cordova platform add android ios  
  
 ##3. GoogleMapを利用するための準備をする
